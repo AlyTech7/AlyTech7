@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="148" viewBox="0 0 900 148" fill="none">
+  <defs>
+    <linearGradient id="sbg" x1="0" y1="0" x2="900" y2="148" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090d14"/>
+      <stop offset="100%" stop-color="#0e1622"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="899" height="147" rx="14" fill="url(#sbg)" stroke="#1e293b"/>
+
+  <!-- Column dividers -->
+  <line x1="225" y1="22" x2="225" y2="126" stroke="#1e293b"/>
+  <line x1="450" y1="22" x2="450" y2="126" stroke="#1e293b"/>
+  <line x1="675" y1="22" x2="675" y2="126" stroke="#1e293b"/>
+
+  <!-- Col 1: Languages -->
+  <text x="28" y="40" class="mono" font-size="11.5" font-weight="600" fill="#10b981" letter-spacing="0.8">LANGUAGES</text>
+  <text x="28" y="70" class="sans" font-size="14" fill="#e2e8f0">Java · TypeScript</text>
+  <text x="28" y="94" class="sans" font-size="14" fill="#e2e8f0">C · JavaScript</text>
+  <text x="28" y="118" class="sans" font-size="14" fill="#94a3b8">SQL · PL/SQL</text>
+
+  <!-- Col 2: Backend & Mobile -->
+  <text x="253" y="40" class="mono" font-size="11.5" font-weight="600" fill="#10b981" letter-spacing="0.8">BACKEND &amp; APP</text>
+  <text x="253" y="70" class="sans" font-size="14" fill="#e2e8f0">Spring Boot · REST</text>
+  <text x="253" y="94" class="sans" font-size="14" fill="#e2e8f0">Android (Java)</text>
+  <text x="253" y="118" class="sans" font-size="14" fill="#94a3b8">PostgreSQL · MongoDB</text>
+
+  <!-- Col 3: Infra & Systems -->
+  <text x="478" y="40" class="mono" font-size="11.5" font-weight="600" fill="#10b981" letter-spacing="0.8">INFRA &amp; OPS</text>
+  <text x="478" y="70" class="sans" font-size="14" fill="#e2e8f0">Docker · Linux</text>
+  <text x="478" y="94" class="sans" font-size="14" fill="#e2e8f0">Git · GitHub Actions</text>
+  <text x="478" y="118" class="sans" font-size="14" fill="#94a3b8">CI/CD · Automation</text>
+
+  <!-- Col 4: Focus -->
+  <text x="703" y="40" class="mono" font-size="11.5" font-weight="600" fill="#10b981" letter-spacing="0.8">DEEPENING IN</text>
+  <text x="703" y="70" class="sans" font-size="14" fill="#e2e8f0">Cloud Architecture</text>
+  <text x="703" y="94" class="sans" font-size="14" fill="#e2e8f0">Cybersecurity</text>
+  <text x="703" y="118" class="sans" font-size="14" fill="#94a3b8">Networking · Systems</text>
+</svg>
