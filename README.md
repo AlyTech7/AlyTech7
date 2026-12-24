@@ -10,6 +10,7 @@ Building backend, Android and web software from Seville. Most of my time goes in
 
 | Project | Summary | Stack |
 | :--- | :--- | :--- |
+| [**Cordon**](https://github.com/AlyTech7/cordon) | Zero-trust runtime security firewall for LLM APIs and MCP tool servers with DLP, taint tracking and CI. | `TypeScript` `Fastify` `Docker` `Terraform` |
 | [**Abonva**](https://github.com/AlyTech7/Abonva) | Recurring expense and subscription tracker across Android, web and API. | `Java` `Spring Boot` `Android` |
 | [**LeFrig**](https://github.com/AlyTech7/LeFrig) | Community platform for marketplace, transport and diaspora services with CI. | `TypeScript` `Docker` `GitHub Actions` |
 
@@ -24,6 +25,6 @@ Building backend, Android and web software from Seville. Most of my time goes in
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlyTech7/AlyTech7/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AlyTech7/AlyTech7/output/github-contribution-grid-snake.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AlyTech7/AlyTech7/output/github-contribution-grid-snake.svg" width="100%" />
   <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/AlyTech7/AlyTech7/output/github-contribution-grid-snake.svg" width="100%" />
 </picture>
