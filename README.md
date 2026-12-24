@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:1e3a5f,100:0ea5e9&height=210&section=header&text=Aly%20El%20Bachir&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20%C2%B7%20Android%20%C2%B7%20Web%20%C2%B7%20Cloud%20%26%20Security&descAlignY=60&descSize=16" width="100%" alt="Aly El Bachir banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:1e3a5f,100:0ea5e9&height=210&section=header&text=Aly%20El%20Bachir&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20%C2%B7%20Android%20%C2%B7%20Web%20%C2%B7%20Cloud%20%C2%B7%20Security&descAlignY=60&descSize=16" width="100%" alt="Aly El Bachir banner" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1200&color=38BDF8&center=true&vCenter=true&width=640&lines=Building+backend%2C+Android+%26+web+software;Java+%C2%B7+Spring+Boot+%C2%B7+TypeScript+%C2%B7+C;Focused+on+cloud+infrastructure+%26+cybersecurity" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=38BDF8&center=true&vCenter=true&width=640&lines=Building+backend%2C+Android+and+web+software;Java+%C2%B7+Spring+Boot+%C2%B7+TypeScript+%C2%B7+C;Focused+on+cloud+infrastructure+and+cybersecurity" alt="Typing animation" />
 </p>
 
 <p align="center">
@@ -20,16 +20,16 @@
 <table>
   <tr>
     <td width="33%" valign="top">
-      <b>Backend & APIs</b><br/><br/>
-      REST APIs, relational data modeling, authentication and clean server-side architecture in Java & Spring Boot.
+      <b>Backend &amp; APIs</b><br/><br/>
+      REST APIs, relational data modeling, authentication and clean server-side architecture in Java &amp; Spring Boot.
     </td>
     <td width="33%" valign="top">
-      <b>Mobile & Web</b><br/><br/>
+      <b>Mobile &amp; Web</b><br/><br/>
       End-to-end Android and TypeScript web applications designed for real daily use, from UI to deployment.
     </td>
     <td width="33%" valign="top">
-      <b>Cloud & Security</b><br/><br/>
-      Containerized workflows with Docker & CI/CD, Linux systems, networking and hands-on cybersecurity.
+      <b>Cloud &amp; Security</b><br/><br/>
+      Containerized workflows with Docker &amp; CI/CD, Linux systems, networking and hands-on cybersecurity.
     </td>
   </tr>
 </table>
@@ -74,7 +74,7 @@
 ### Activity
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AlyTech7&theme=github-dark-blue&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" height="175" alt="GitHub streak stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AlyTech7&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=38BDF8&sideLabels=C9D1D9&dates=8B949E&stroke=21262D" height="175" alt="GitHub streak stats" />
 </p>
 
 <p align="center">
